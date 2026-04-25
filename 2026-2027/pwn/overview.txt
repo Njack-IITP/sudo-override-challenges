@@ -1,0 +1,17 @@
+babypwn :
+	normal easy buffer overflow ret2win
+
+dilemma : 32 bit , NO PIE , NX ON
+	buffer overflow , leak libc , call system
+
+archivist :
+	format string , got overwrite , leak libc , call system
+
+notes :
+	UAF leak heap , tcache mangling, get chunk and modify variable
+
+revvm :
+	custom binary arch , read memory out of bounds
+
+mines :
+	shellcode tricks with exit mines

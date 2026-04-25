@@ -1,0 +1,21 @@
+<h1>NoteVault</h1>
+
+<form action="/create" method="POST">
+<textarea name="note"></textarea>
+<button>Create</button>
+</form>
+
+<h2>Preview your note</h2>
+
+<form action="/preview">
+<input name="note">
+<button>Preview</button>
+</form>
+
+<h3>Notes</h3>
+
+<ul>
+{% for n in notes %}
+<li>{{n}}</li>
+{% endfor %}
+</ul>

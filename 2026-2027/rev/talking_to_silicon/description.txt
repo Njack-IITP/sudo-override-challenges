@@ -1,0 +1,2 @@
+This device is constantly sending something over UART. We suspect it might be leaking a flag.
+We dumped the firmware and took a photo of the chip. Can you figure out what it is transmitting?

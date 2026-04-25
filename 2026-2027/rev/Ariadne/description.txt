@@ -1,0 +1,2 @@
+I found this small maze game somewhere.
+See if you can make it to the end.
