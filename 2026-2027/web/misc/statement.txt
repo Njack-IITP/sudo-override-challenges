@@ -1,0 +1,3 @@
+We all know machines only understand 0s and 1s, so they have to convert all numbers and characters into binary so they can actually process them.
+
+just a lame fact...

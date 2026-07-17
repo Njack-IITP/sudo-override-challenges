@@ -1,0 +1,1 @@
+As Huzaim was learning web devlopment, he built a project "note-taking platform". He added a "preview feature" so users can render notes before publishing. But, he made a mistake (as all learners do)... see if you can exploit it!
